@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HomeSense | Smart Home Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">⌂</span><span>Home<span class="brand-accent">Sense</span><small>SMART LIVING</small></span></a>
+      <div class="side-label">MENU</div>
+      <nav class="nav-links">
+        <a class="active" href="index.html"><span>▦</span> Dashboard</a>
+        <a href="devices.html"><span>▣</span> Devices</a>
+        <a href="history.html"><span>◷</span> Sensor History</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="home-card"><div class="home-icon">⌂</div><b>My Home</b><span>Coimbatore, India</span><small><i></i> All systems normal</small></div>
+        <a href="#" class="help-link">ⓘ Help & Support</a>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div><div class="eyebrow">MONDAY, JANUARY 2, 2027</div><h1>Dashboard</h1></div>
+        <div class="top-actions"><span class="online-pill"><i></i> System online</span><div class="avatar">S</div></div>
+      </header>
+      <section class="welcome-row">
+        <div><h2>Good morning, Sunil <span>☀️</span></h2><p>Here's what's happening at your home today.</p></div>
+        <div class="weather"><span>☀</span><div><b>28°C</b><small>Mostly sunny</small></div></div>
+      </section>
+      <section class="stats-grid">
+        <article class="stat-card"><div class="stat-head"><span>Temperature</span><span class="stat-icon warm">♨</span></div><div class="stat-value" id="tempValue">26.5<span>°C</span></div><div class="stat-foot"><span class="trend up">↗ 1.2°</span> from yesterday</div><div class="mini-line temp-line"></div></article>
+        <article class="stat-card"><div class="stat-head"><span>Humidity</span><span class="stat-icon blue">◉</span></div><div class="stat-value" id="humidityValue">48<span>%</span></div><div class="stat-foot"><span class="trend down">↘ 3%</span> from yesterday</div><div class="mini-line humidity-line"></div></article>
+        <article class="stat-card"><div class="stat-head"><span>Energy usage</span><span class="stat-icon teal">ϟ</span></div><div class="stat-value" id="energyValue">12.8<span> kWh</span></div><div class="stat-foot"><span class="trend up">↗ 4.5%</span> from yesterday</div><div class="mini-line energy-line"></div></article>
+      </section>
+      <section class="content-grid">
+        <article class="panel environment-panel">
+          <div class="panel-heading"><div><h3>Home environment</h3><p>Live sensor readings</p></div><span class="live-dot">LIVE</span></div>
+          <div class="sensor-row"><div class="sensor-icon temp">♨</div><div class="sensor-info"><b>Temperature</b><small>Living room sensor</small></div><strong>26.5°C</strong></div>
+          <div class="progress-track"><div class="progress-fill temp-fill" style="width:66%"></div></div>
+          <div class="sensor-row"><div class="sensor-icon humidity">◉</div><div class="sensor-info"><b>Humidity</b><small>Living room sensor</small></div><strong>48%</strong></div>
+          <div class="progress-track"><div class="progress-fill humidity-fill" style="width:48%"></div></div>
+          <div class="sensor-row"><div class="sensor-icon air">⌁</div><div class="sensor-info"><b>Air quality</b><small>Indoor air quality index</small></div><strong>Good</strong></div>
+          <div class="progress-track"><div class="progress-fill air-fill" style="width:32%"></div></div>
+        </article>
+        <article class="panel devices-panel">
+          <div class="panel-heading"><div><h3>Quick controls</h3><p>Manage your smart devices</p></div><a href="devices.html" class="text-link">View all →</a></div>
+          <div class="device-control"><div class="device-symbol light-symbol">☼</div><div class="device-info"><b>Living room light</b><small id="lightStatus">On · 80% brightness</small></div><label class="switch"><input type="checkbox" checked data-device="light"><span></span></label></div>
+          <div class="device-control"><div class="device-symbol fan-symbol">✣</div><div class="device-info"><b>Ceiling fan</b><small id="fanStatus">On · Speed 2</small></div><label class="switch"><input type="checkbox" checked data-device="fan"><span></span></label></div>
+          <div class="device-control"><div class="device-symbol ac-symbol">❄</div><div class="device-info"><b>Air conditioner</b><small id="acStatus">Off · 24°C</small></div><label class="switch"><input type="checkbox" data-device="ac"><span></span></label></div>
+        </article>
+      </section>
+      <section class="panel activity-panel">
+        <div class="panel-heading"><div><h3>Recent activity</h3><p>Latest updates from your smart home</p></div><a href="history.html" class="text-link">View history →</a></div>
+        <div class="activity-list"><div class="activity-icon teal-bg">ϟ</div><div><b>Energy usage updated</b><small>Smart meter recorded 12.8 kWh today</small></div><time>10:42 AM</time></div>
+        <div class="activity-list"><div class="activity-icon yellow-bg">☼</div><div><b>Living room light switched on</b><small>Device is working normally</small></div><time>09:18 AM</time></div>
+        <div class="activity-list"><div class="activity-icon blue-bg">◉</div><div><b>Humidity sensor reported</b><small>Indoor humidity is within the normal range</small></div><time>08:30 AM</time></div>
+      </section>
+      <footer>© 2027 HomeSense Smart Home. Designed for smarter living.</footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
